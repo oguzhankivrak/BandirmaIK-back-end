@@ -1,0 +1,32 @@
+{
+    "kind": "collectionType",
+    "collectionName": "organization_infos",
+    "info": {
+        "singularName": "organization-info",
+        "pluralName": "organization-infos",
+        "displayName": "organization-info"
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "attributes": {
+        "about": {
+            "type": "blocks"
+        },
+        "mission": {
+            "type": "blocks"
+        },
+        "vision": {
+            "type": "blocks"
+        },
+        "president_message": {
+            "type": "blocks"
+        },
+        "general_manager": {
+            "type": "blocks"
+        },
+        "organization_chart": {
+            "type": "blocks"
+        }
+    }
+}

@@ -1,0 +1,60 @@
+{
+  "kind": "collectionType",
+  "collectionName": "addresses",
+  "info": {
+    "singularName": "address",
+    "pluralName": "addresses",
+    "displayName": "address",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "street_line1": {
+      "type": "text"
+    },
+    "street_line2": {
+      "type": "text"
+    },
+    "postal_code": {
+      "type": "string"
+    },
+    "instructions": {
+      "type": "text"
+    },
+    "latitude": {
+      "type": "decimal"
+    },
+    "longitude": {
+      "type": "decimal"
+    },
+    "city": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::city.city",
+      "inversedBy": "addresses"
+    },
+    "events": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::event.event",
+      "mappedBy": "addresses"
+    },
+    "tesis": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::tesis.tesis",
+      "inversedBy": "addresses"
+    },
+    "display_name": {
+      "type": "string"
+    },
+    "contact_infos": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::contact-info.contact-info",
+      "inversedBy": "addresses"
+    }
+  }
+}

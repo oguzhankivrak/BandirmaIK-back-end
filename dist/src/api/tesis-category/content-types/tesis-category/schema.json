@@ -1,0 +1,30 @@
+{
+    "kind": "collectionType",
+    "collectionName": "tesis_categories",
+    "info": {
+        "singularName": "tesis-category",
+        "pluralName": "tesis-categories",
+        "displayName": "tesis-category",
+        "description": ""
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "attributes": {
+        "name": {
+            "type": "string"
+        },
+        "tesislers": {
+            "type": "relation",
+            "relation": "oneToMany",
+            "target": "api::tesis.tesis",
+            "mappedBy": "tesis_category"
+        },
+        "description": {
+            "type": "text"
+        },
+        "short_code": {
+            "type": "uid"
+        }
+    }
+}

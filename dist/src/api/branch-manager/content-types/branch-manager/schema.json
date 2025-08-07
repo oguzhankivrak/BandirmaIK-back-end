@@ -1,0 +1,27 @@
+{
+    "kind": "collectionType",
+    "collectionName": "branch_managers",
+    "info": {
+        "singularName": "branch-manager",
+        "pluralName": "branch-managers",
+        "displayName": "branch-manager",
+        "description": ""
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "attributes": {
+        "teses": {
+            "type": "relation",
+            "relation": "manyToMany",
+            "target": "api::tesis.tesis",
+            "inversedBy": "branch_managers"
+        },
+        "users": {
+            "type": "relation",
+            "relation": "manyToMany",
+            "target": "plugin::users-permissions.user",
+            "inversedBy": "branch_managers"
+        }
+    }
+}

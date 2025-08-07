@@ -1,0 +1,33 @@
+{
+    "kind": "collectionType",
+    "collectionName": "doc_items",
+    "info": {
+        "singularName": "doc-item",
+        "pluralName": "doc-items",
+        "displayName": "doc-item"
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "attributes": {
+        "title": {
+            "type": "string"
+        },
+        "file_url": {
+            "allowedTypes": [
+                "images",
+                "files",
+                "videos",
+                "audios"
+            ],
+            "type": "media",
+            "multiple": false
+        },
+        "description": {
+            "type": "text"
+        },
+        "category": {
+            "type": "string"
+        }
+    }
+}

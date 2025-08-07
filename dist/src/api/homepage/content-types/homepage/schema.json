@@ -1,0 +1,58 @@
+{
+    "kind": "collectionType",
+    "collectionName": "homepages",
+    "info": {
+        "singularName": "homepage",
+        "pluralName": "homepages",
+        "displayName": "homepage",
+        "description": ""
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "attributes": {
+        "title": {
+            "type": "string"
+        },
+        "slogan": {
+            "type": "string"
+        },
+        "description": {
+            "type": "string"
+        },
+        "media": {
+            "type": "media",
+            "multiple": true,
+            "required": false,
+            "allowedTypes": [
+                "images",
+                "files",
+                "videos",
+                "audios"
+            ]
+        },
+        "instagram": {
+            "type": "string"
+        },
+        "facebook": {
+            "type": "string"
+        },
+        "x": {
+            "type": "string"
+        },
+        "youtube": {
+            "type": "string"
+        },
+        "about_us": {
+            "type": "text"
+        },
+        "vision_mission": {
+            "type": "text"
+        },
+        "address": {
+            "type": "relation",
+            "relation": "oneToOne",
+            "target": "api::address.address"
+        }
+    }
+}

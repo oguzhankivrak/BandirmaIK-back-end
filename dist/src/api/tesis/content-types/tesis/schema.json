@@ -1,0 +1,79 @@
+{
+    "kind": "collectionType",
+    "collectionName": "teses",
+    "info": {
+        "singularName": "tesis",
+        "pluralName": "tesisler",
+        "displayName": "tesis",
+        "description": ""
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "attributes": {
+        "name": {
+            "type": "string"
+        },
+        "description": {
+            "type": "text"
+        },
+        "phone": {
+            "type": "string"
+        },
+        "email": {
+            "type": "email"
+        },
+        "image_url": {
+            "type": "media",
+            "multiple": true,
+            "required": false,
+            "allowedTypes": [
+                "images",
+                "files",
+                "videos",
+                "audios"
+            ]
+        },
+        "display_order": {
+            "type": "integer"
+        },
+        "addresses": {
+            "type": "relation",
+            "relation": "oneToOne",
+            "target": "api::address.address",
+            "mappedBy": "tesis"
+        },
+        "about": {
+            "type": "blocks"
+        },
+        "slug": {
+            "type": "string",
+            "required": true,
+            "unique": true
+        },
+        "tesis_category": {
+            "type": "relation",
+            "relation": "manyToOne",
+            "target": "api::tesis-category.tesis-category",
+            "inversedBy": "tesislers"
+        },
+        "branch_managers": {
+            "type": "relation",
+            "relation": "manyToMany",
+            "target": "api::branch-manager.branch-manager",
+            "mappedBy": "teses"
+        },
+        "events": {
+            "type": "relation",
+            "relation": "manyToMany",
+            "target": "api::event.event",
+            "mappedBy": "teses"
+        },
+        "menus": {
+            "type": "relation",
+            "relation": "manyToMany",
+            "target": "api::menu.menu",
+            "mappedBy": "teses"
+        }
+    }
+}

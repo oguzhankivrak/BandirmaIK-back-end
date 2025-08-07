@@ -1,0 +1,36 @@
+{
+    "kind": "collectionType",
+    "collectionName": "newss",
+    "info": {
+        "singularName": "news",
+        "pluralName": "newss",
+        "displayName": "news"
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "attributes": {
+        "title": {
+            "type": "string"
+        },
+        "slug": {
+            "type": "uid"
+        },
+        "content": {
+            "type": "text"
+        },
+        "image_url": {
+            "allowedTypes": [
+                "images",
+                "files",
+                "videos",
+                "audios"
+            ],
+            "type": "media",
+            "multiple": true
+        },
+        "active": {
+            "type": "boolean"
+        }
+    }
+}

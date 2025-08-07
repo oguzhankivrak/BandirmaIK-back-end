@@ -1,0 +1,39 @@
+{
+    "kind": "collectionType",
+    "collectionName": "job_applications",
+    "info": {
+        "singularName": "job-application",
+        "pluralName": "job-applications",
+        "displayName": "job-application"
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "attributes": {
+        "full_name": {
+            "type": "string"
+        },
+        "email": {
+            "type": "email"
+        },
+        "phone": {
+            "type": "string"
+        },
+        "position_applied": {
+            "type": "string"
+        },
+        "cv_file_url": {
+            "allowedTypes": [
+                "images",
+                "files",
+                "videos",
+                "audios"
+            ],
+            "type": "media",
+            "multiple": false
+        },
+        "cover_letter": {
+            "type": "blocks"
+        }
+    }
+}
